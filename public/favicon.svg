@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="AD">
+  <defs>
+    <radialGradient id="saffronGlow" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#FF8A1F" stop-opacity="0.42" />
+      <stop offset="55%" stop-color="#E5482F" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0C0A09" stop-opacity="0" />
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="b1" />
+      <feGaussianBlur stdDeviation="4.8" result="b2" />
+      <feMerge>
+        <feMergeNode in="b2" />
+        <feMergeNode in="b1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0C0A09" />
+  <rect width="64" height="64" rx="14" fill="url(#saffronGlow)" />
+  <text
+    x="32"
+    y="42"
+    text-anchor="middle"
+    font-family="Impact, 'Arial Narrow', sans-serif"
+    font-size="30"
+    font-weight="700"
+    letter-spacing="1"
+    fill="#FF8A1F"
+    opacity="0.72"
+    filter="url(#glow)"
+  >AD</text>
+  <text
+    x="32"
+    y="42"
+    text-anchor="middle"
+    font-family="Impact, 'Arial Narrow', sans-serif"
+    font-size="30"
+    font-weight="700"
+    letter-spacing="1"
+    fill="#F3EBDD"
+  >AD</text>
+</svg>
